@@ -1,0 +1,40 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+   height: 100vh;
+    border: 2px solid black;
+   display:grid ;
+       grid-template-columns: 1000px 1fr 1fr;
+       grid-template-rows: 1fr 1r 1fr;
+}
+.box{
+    border: 2px solid black;
+    margin: 5px;
+}
+#box1{
+   grid-column: 1/4; 
+   background-color: yellow;
+}
+#box2{
+   grid-row: 2/4; 
+    background-color: yellow;
+}
+
+#box5{
+   grid-column: 1/4; 
+    background-color: yellow;
+}
+
+#box3{
+grid-row: 2/4;
+ background-color: yellow;
+}
+
+#box4{
+grid-row: 2/4;
+ background-color: yellow;
+
+}

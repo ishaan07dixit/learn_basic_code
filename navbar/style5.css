@@ -1,0 +1,21 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.background{
+    height: 600px;
+}
+img{
+    height: 1000px;
+}
+h1{
+    color: white;
+    padding-left: 650px;
+    padding-bottom: 40px;
+}
+p{
+    color: white;
+    padding-left: 150px;
+    padding-top: 40px;
+}

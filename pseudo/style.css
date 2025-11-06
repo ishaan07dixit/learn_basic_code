@@ -1,0 +1,28 @@
+ /* a:link{
+    background-color: aqua; 
+ } 
+ a:visited{
+  color: orange;
+} 
+ a:hover{
+    background-color: beige;
+ }
+ a:active{
+    background-color: chocolate;
+
+ } */
+
+/* li:first-child{
+    color: aqua;
+} */
+
+h1::after{
+   content: " infosystem";
+}
+p::first-line{
+   background-color: blue;
+}
+p::selection{
+   color: white;
+   background-color: crimson;
+}

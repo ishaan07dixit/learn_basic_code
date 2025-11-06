@@ -1,0 +1,29 @@
+.box{
+    border: 2px dotted black;
+    margin: 4px;
+    width: 100px;
+    height: 100px;
+
+}
+.container{
+    border: 2px solid black;
+    height: 100vh   ;
+    
+    display: flex;
+    
+    flex-direction: row;  
+     /* flex-direction: row-reverse; */
+    /* flex-direction: column;  */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* flex-direction: column-reverse; */
+    /* justify-content: start; */
+    
+        /* justify-content:end ;  */
+       /* justify-content: space-evenly;  */
+       /* justify-content: space-around; */
+          /* justify-content: space-between; */
+           align-items: center;        
+/* align-items: end;  */
+/* align-items: start; */
+}

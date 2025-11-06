@@ -1,0 +1,53 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: red;
+
+}
+.nav
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    list-style: none;
+    align-items: center;
+    font-size: 30px;
+
+}
+li:hover{
+    color: brown;
+
+}
+.box4
+{
+    display: none;
+}
+.box3:hover .box4{
+    display:block;
+
+}
+.box2
+{
+    display: none;
+}
+.box1:hover .box2{
+    display:block;
+
+}
+.box6
+{
+    display: none;
+}
+.box5:hover .box6{
+    display:block;
+
+}
+.box8
+{
+    display: none;
+}
+.box7:hover .box8{
+    display:block;
+
+}

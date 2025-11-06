@@ -1,0 +1,104 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0d0d1a;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Coverflow Section */
+.coverflow-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  background: #111;
+}
+.coverflow {
+  width: 800px;
+  height: 300px;
+  position: relative;
+  perspective: 1200px;
+  transform-style: preserve-3d;
+}
+.coverflow input {
+  display: none;
+}
+.coverflow label {
+  position: absolute;
+  width: 400px;
+  height: 300px;
+  left: 200px;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+.coverflow img {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+}
+/* Slide positions */
+#s1:checked ~ #slide1 {
+  transform: translateX(0) scale(1.2);
+  z-index: 3;
+}
+#s1:checked ~ #slide2 {
+  transform: translateX(250px) rotateY(-45deg);
+}
+#s1:checked ~ #slide3 {
+  transform: translateX(500px) rotateY(-60deg);
+}
+#s1:checked ~ #slide4 {
+  transform: translateX(-250px) rotateY(45deg);
+}
+#s1:checked ~ #slide5 {
+  transform: translateX(-500px) rotateY(60deg);
+}
+#s2:checked ~ #slide2 {
+  transform: translateX(0) scale(1.2);
+  z-index: 3;
+}
+#s2:checked ~ #slide3 {
+  transform: translateX(250px) rotateY(-45deg);
+}
+#s2:checked ~ #slide4 {
+  transform: translateX(500px) rotateY(-60deg);
+}
+#s2:checked ~ #slide5 {
+  transform: translateX(-250px) rotateY(45deg);
+}
+#s2:checked ~ #slide1 {
+  transform: translateX(-500px) rotateY(60deg);
+}
+#s3:checked ~ #slide3 {
+  transform: translateX(0) scale(1.2);
+  z-index: 3;
+}
+#s3:checked ~ #slide4 {
+  transform: translateX(250px) rotateY(-45deg);
+}
+#s3:checked ~ #slide5 {
+  transform: translateX(500px) rotateY(-60deg);
+}
+#s3:checked ~ #slide1 {
+  transform: translateX(-250px) rotateY(45deg);
+}
+#s3:checked ~ #slide2 {
+  transform: translateX(-500px) rotateY(60deg);
+}#s4:checked ~ #slide4 {
+  transform: translateX(0) scale(1.2);
+  z-index: 3;
+}
+#s4:checked ~ #slide5 {
+  transform: translateX(250px) rotateY(-45deg);
+}
+#s4:checked ~ #slide1 {
+  transform: translateX(500px) rotateY(-60deg);
+}
+#s4:checked ~ #slide2 {
+  transform: translateX(-250px) rotateY(45deg);
+}
+#s4:checked ~ #slide3 {
+  transform: translateX(-500px) rotateY(60deg);
+}

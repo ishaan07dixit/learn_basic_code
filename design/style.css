@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.navi{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: aquamarine;
+    height: 50px;
+    align-items: center;
+    list-style: none;
+
+}
+li{
+    font-size: 30px;
+    font-weight: bolder;
+
+}
+li:hover{
+color: brown;
+}

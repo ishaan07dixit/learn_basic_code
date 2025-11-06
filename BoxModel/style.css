@@ -1,0 +1,28 @@
+.container1{
+  border: 2px solid black;
+  /* margin-left: 100px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  margin-right: 100px; */
+
+  /* margin: 40px; */
+
+
+  /* margin: 40px 40px 40px 40px; */
+
+
+
+  margin: 40px 40px;
+}
+.container2{
+  
+    border: 5px dotted rebeccapurple;
+}
+#AA{
+    color: burlywood;
+    padding: 0px 0px 0px 700px;
+}
+#AB{
+    color: wheat;
+    padding: 0px 0px 0px 750px;
+}
